@@ -1,0 +1,12 @@
+.pipeline_env/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+data/raw/
+data/processed/
+results/predictions.csv
+*.joblib
+
+
+.cache/
